@@ -16,23 +16,47 @@ const app = new App({
     });
 
 
-    app.message(async ({ message, say }) => {
+
+
+ app.message(async ({ message, client }) => {
         if (message.subtype === undefined) {
             if (message.text && message.text.toLowerCase().includes('nya')) {
-                await say("D-did you just say Nya~? UwU");
+                await client.chat.postMessage({
+                    channel: message.channel,
+                    text: "D-did you just say Nya~? UwU",
+                    token: process.env.SLACK_BOT_TOKEN!,
+                    thread_ts: message.ts
+                });
             }
-        }
-    });
-
-  app.message(async ({ message, say }) => {
-        if (message.subtype === undefined) {
             if (message.text && message.text.toLowerCase().includes('uwu')) {
-                await say("*gasp* you said Uwu~!? OMG that's so sugoi, uwu~! <3");
+                await client.chat.postMessage({
+                    channel: message.channel,
+                    text: "*gasp* you said Uwu~!? OMG that's so sugoi, uwu~! <3",
+                    token: process.env.SLACK_BOT_TOKEN!,
+                    thread_ts: message.ts
+                });
             }
         }
-    });
+    });    
+   
 
-
+ 
+app.command('/nya', async ({ command, ack, respond,client, }) => {
+  // Acknowledge command request
+  await ack();
+  const amount = Number(command.text);
+    if (isNaN(amount)|| amount === undefined || amount <= 0) {
+        await respond('Please provide a valid number.');
+        return;
+    }
+for (let i = 0; i < amount; i++) {
+     await client.chat.postMessage({
+                    channel: command.channel_id,
+                    text: "Nya~",
+                    token: process.env.SLACK_BOT_TOKEN!,
+                });
+}
+});
 
 
 
