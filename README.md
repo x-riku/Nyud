@@ -1,6 +1,7 @@
 # Nyud
  Slack Bot for the finest Nya-ers!
  This bot's a joke, please note that LOL!
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/3dd416d2-9009-42f0-9cea-bd100aeccc3b" />
 
  
 This bot welcomes you to the "Nyud" channel in the HackClub Slack!
