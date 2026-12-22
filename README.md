@@ -4,7 +4,7 @@
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/3dd416d2-9009-42f0-9cea-bd100aeccc3b" />
 
  
-This bot welcomes you to the "Nyud" channel in the HackClub Slack!
+This bot welcomes you to the "Nyaud" channel in the HackClub Slack!
 
 
 In addition, this bot also will respond to "/Nya #" by spamming the word "Nya" the amount you input(so e.g. /Nya 3)
